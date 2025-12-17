@@ -1,13 +1,14 @@
 # Node.js HTTP Server
 
 ## Project Overview
-- A minimal, pure Node.js HTTP server implementing REST API for user management.
+- A minimal, pure Node.js HTTP server implementing REST API for user management using native SQLite Node.js module
 
 
 ## Features
 - **CORS Support**: Cross-origin resource sharing enabled
 - **JSON API**: All requests/responses in JSON format
 - **Error Handling**: Proper HTTP status codes and error messages
+- **SQLite Integration**: Lightweight database for data persistence
 
 ## User Object Schema
 
@@ -65,12 +66,6 @@ curl -X PUT http://localhost:3000/users/1 \
   -d '{"first_name":"UpdatedName"}'
 ```
 
-### Delete user
-```bash
-curl -X DELETE http://localhost:3000/users/1
-```
-
-
 ## Development Notes
 
 This is a minimal viable product (MVP) demonstrating:
@@ -79,3 +74,4 @@ This is a minimal viable product (MVP) demonstrating:
 - Request/response handling
 - CORS implementation
 - Error management
+- SQLite Integration with insert, update, and query operations
